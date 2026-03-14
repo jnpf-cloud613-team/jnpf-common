@@ -1,0 +1,1 @@
+org.springframework.context.ApplicationContextInitializer=jnpf.config.Conf2SystemConfiguration,jnpf.util.context.SpringContext

@@ -1,0 +1,2 @@
+jnpfDubboToken=jnpf.filter.MyDubboTokenFilter
+jnpfDubboRequest=jnpf.filter.MyDubboRequestFilter
